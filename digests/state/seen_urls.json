@@ -1,19 +1,4 @@
 {
-  "2026-W43": {
-    "generated_at": "2026-10-19T00:57:31.475941Z",
-    "urls": [
-      "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-      "https://github.com/langchain-ai/langgraph/releases/tag/1.2.16",
-      "https://claude.dev/blog/solving-code-review-at-anthropic",
-      "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0",
-      "https://huggingface.co/papers/2610.22280",
-      "https://huggingface.co/papers/2610.22350",
-      "https://huggingface.co/papers/2610.22200",
-      "https://huggingface.co/papers/2610.22344",
-      "https://huggingface.co/papers/2610.21463",
-      "https://simonwillison.net/2026/Oct/13/geoffrey-huntley"
-    ]
-  },
   "2026-W44": {
     "generated_at": "2026-10-26T01:04:39.200365Z",
     "urls": [
@@ -57,6 +42,21 @@
       "https://huggingface.co/papers/2611.06768",
       "https://simonwillison.net/2026/Nov/3/datasette-agent",
       "https://huggingface.co/papers/2611.06500"
+    ]
+  },
+  "2026-W47": {
+    "generated_at": "2026-11-16T02:39:20.852981Z",
+    "urls": [
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.2.1",
+      "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.3.2",
+      "https://simonwillison.net/2026/Nov/11/gemini-decisions-api",
+      "https://huggingface.co/papers/2607.13920",
+      "https://huggingface.co/papers/2611.17167",
+      "https://huggingface.co/papers/2611.16748",
+      "https://simonwillison.net/2026/Nov/11/llm",
+      "https://simonwillison.net/2026/Nov/10/muse-ember",
+      "https://huggingface.co/blog/decision",
+      "https://huggingface.co/papers/2611.14256"
     ]
   }
 }
