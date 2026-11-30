@@ -1,19 +1,4 @@
 {
-  "2026-W45": {
-    "generated_at": "2026-11-02T02:13:53.582425Z",
-    "urls": [
-      "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "https://github.com/langchain-ai/langgraph/releases/tag/1.2.19",
-      "https://cyberplace.social/@GossiTheDog/117528831681803563",
-      "https://huggingface.co/blog/mistral-large4",
-      "https://huggingface.co/papers/2610.39301",
-      "https://huggingface.co/papers/2610.39264",
-      "https://huggingface.co/papers/2610.40454",
-      "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning",
-      "https://latent.space/p/opus55",
-      "https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache"
-    ]
-  },
   "2026-W46": {
     "generated_at": "2026-11-09T02:29:35.493925Z",
     "urls": [
@@ -57,6 +42,21 @@
       "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash",
       "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
       "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
+    ]
+  },
+  "2026-W49": {
+    "generated_at": "2026-11-30T04:00:16.751751Z",
+    "urls": [
+      "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan",
+      "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+      "https://news.ycombinator.com/item?id=50630809",
+      "https://twitter.com/raul_bs3/status/2125213756238291075",
+      "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
+      "https://z.ai/blog/glm-5.4"
     ]
   }
 }
