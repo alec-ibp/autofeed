@@ -1,19 +1,4 @@
 {
-  "2026-W46": {
-    "generated_at": "2026-11-09T02:29:35.493925Z",
-    "urls": [
-      "https://github.com/synchopate/llama-modchip",
-      "https://www.lorekit.io/blog/open-agent-memory-format",
-      "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-      "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.14",
-      "https://github.com/rivet-dev/rivet",
-      "https://github.com/AGGIB/Stroq",
-      "https://kadhar.dev/blog/multi-agent-systems-from-scratch",
-      "https://huggingface.co/papers/2611.06768",
-      "https://simonwillison.net/2026/Nov/3/datasette-agent",
-      "https://huggingface.co/papers/2611.06500"
-    ]
-  },
   "2026-W47": {
     "generated_at": "2026-11-16T02:39:20.852981Z",
     "urls": [
@@ -57,6 +42,21 @@
       "https://twitter.com/raul_bs3/status/2125213756238291075",
       "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you",
       "https://z.ai/blog/glm-5.4"
+    ]
+  },
+  "2026-W50": {
+    "generated_at": "2026-12-07T04:04:48.107319Z",
+    "urls": [
+      "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "https://huggingface.co/papers/2612.07395",
+      "https://bair.berkeley.edu/blog/2026/12/03/fcs2",
+      "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+      "https://huggingface.co/papers/2612.04874",
+      "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+      "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+      "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
     ]
   }
 }
